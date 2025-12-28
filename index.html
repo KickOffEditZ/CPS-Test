@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPS Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MAIN MENU -->
+  <div id="mainMenu" class="menu">
+    <h1>CPS Arcade</h1>
+    <p>Developer: Pratham</p>
+    <button id="playBtn">PLAY</button>
+    <div class="decor">
+      <!-- Simple arcade style decorations -->
+      <span class="star">★</span>
+      <span class="star">★</span>
+      <span class="star">★</span>
+    </div>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="game" style="display:none;">
+    <h1>CPS Click Test</h1>
+    <p>Click as fast as you can in <span id="timeDisplay">5</span> seconds!</p>
+
+    <div id="timerBarContainer">
+      <div id="timerBar"></div>
+    </div>
+
+    <button id="clickBtn">CLICK ME</button>
+    <button id="resetBtn">RESET</button>
+
+    <p id="result">Clicks: 0</p>
+    <p id="cps">CPS: 0</p>
+    <p id="bestCPS">Best CPS: 0</p>
+  </div>
+
+  <footer>Created by Pratham</footer>
+  <script src="script.js"></script>
+</body>
+</html>
